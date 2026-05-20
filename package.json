@@ -1,0 +1,23 @@
+{
+  "name": "ejercicio5",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.6.0",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.39.4",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "vite-plugin-react": "^4.0.1"
+  }
+}
